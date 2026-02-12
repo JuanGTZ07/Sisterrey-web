@@ -1,8 +1,29 @@
 body {
     margin: 0;
     padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
 .introbar {
-    background-color: azure;
+    background-color: rgb(205, 215, 215);
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(78, 203, 248);
+    display: flex;
+    justify-content: center;
+}
+
+ul li a {
+    display: block;
+    color: rgb(0, 0, 0);
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    background-color: rgb(51, 217, 223);
 }
